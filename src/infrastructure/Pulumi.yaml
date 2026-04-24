@@ -1,0 +1,4 @@
+name: proofsvc-service
+description: Infrastructure for proofsvc service
+runtime:
+  name: nodejs
